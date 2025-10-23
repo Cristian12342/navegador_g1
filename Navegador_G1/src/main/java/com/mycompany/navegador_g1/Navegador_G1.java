@@ -13,6 +13,6 @@ public class Navegador_G1 {
     public static void main(String[] args) {
        
         
-        Pagina paginaUno = new Pagina("Htpps:espoch.edu.ec");
+        
     }
 }
